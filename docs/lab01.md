@@ -43,6 +43,7 @@ High Level Design สถาปัตยกรรมไม่มีชั้น�
 
 
 
+
 แหล่งอ้างอิง
 U.S. Securities and Exchange Commission. (2013). In the Matter of Knight Capital Americas LLC, Release No. 34-70694. เผยแพร่วันที่ 16 ตุลาคม 2013. https://www.sec.gov/litigation/admin/2013/34-70694.pdf
 การใช้ AI
