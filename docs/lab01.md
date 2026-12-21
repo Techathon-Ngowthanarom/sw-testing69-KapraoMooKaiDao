@@ -42,3 +42,8 @@ High Level Design สถาปัตยกรรมไม่มีชั้น�
 5 การทดสอบระดับใดควรจับได้
 
 
+
+แหล่งอ้างอิง
+U.S. Securities and Exchange Commission. (2013). In the Matter of Knight Capital Americas LLC, Release No. 34-70694. เผยแพร่วันที่ 16 ตุลาคม 2013. https://www.sec.gov/litigation/admin/2013/34-70694.pdf
+การใช้ AI
+กลุ่มใช้ AI ช่วยค้นหาเอกสารต้นทางของ SEC และช่วยอธิบายศัพท์เป็นภาษาไทย ตัวเลขทุกตัวในงานนี้ตรวจกับแหล่งอ้างอิงแล้ว ส่วนการวิเคราะห์ในหัวข้อ 3 ถึง 5 เป็นความเห็นของกลุ่ม
